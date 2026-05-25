@@ -1,0 +1,3 @@
+module.exports=[66188,a=>{"use strict";var b=a.i(7997),c=a.i(95936);a.s(["default",0,function(){return(0,b.jsxs)("main",{className:"mx-auto min-h-[46vh] max-w-3xl px-4 py-16 sm:px-6",children:[(0,b.jsx)("h1",{className:"mb-3 text-4xl font-black leading-tight text-neutral-950 sm:text-5xl",children:"செய்தி கிடைக்கவில்லை"}),(0,b.jsx)("p",{className:"mb-5 leading-8 text-neutral-700",children:"நீங்கள் தேடிய பக்கம் மாற்றப்பட்டிருக்கலாம் அல்லது நீக்கப்பட்டிருக்கலாம்."}),(0,b.jsx)(c.default,{className:"font-black text-red-700 hover:text-red-900",href:"/",children:"முகப்புக்கு திரும்புக"})]})}])},2894,a=>{a.n(a.i(66188))}];
+
+//# sourceMappingURL=app_not-found_tsx_0u.hoe4._.js.map

@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #111111;
+  font-family: "Noto Sans Tamil", "Latha", "Vijaya", system-ui, sans-serif;
+  line-height: 1.75;
+  text-rendering: optimizeLegibility;
+}
+
+@keyframes tickerMove {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-content {
+  animation: tickerMove 28s linear infinite;
+}
+
+.ticker-content:hover {
+  animation-play-state: paused;
+}
